@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple camera glyph: body + lens, white on transparent (bg comes from adaptive icon). -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,44h8l4,-8h28l4,8h8c4.4,0 8,3.6 8,8v24c0,4.4 -3.6,8 -8,8H28c-4.4,0 -8,-3.6 -8,-8V52c0,-4.4 3.6,-8 8,-8z" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M54,74m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,68m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+</vector>

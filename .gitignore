@@ -1,0 +1,30 @@
+# ---- Python ----
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.db
+*.sqlite3
+.env
+
+# ---- SnapSync runtime data (never commit personal photos/DB) ----
+storage/
+snapsync.db
+snapsync_test.db
+
+# ---- Android ----
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

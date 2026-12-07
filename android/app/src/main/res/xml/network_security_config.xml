@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- V1 is LOCAL NETWORK ONLY (home Wi-Fi / private Tailscale), served over
+     plain HTTP by the laptop. Cleartext is permitted for that reason only.
+     Never use this config against the public internet. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
